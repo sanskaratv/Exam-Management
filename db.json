@@ -1,0 +1,82 @@
+{
+  "assessments": [
+    {
+      "id": "1",
+      "title": "Java Basics Test",
+      "duration": 30,
+      "totalMarks": 20
+    },
+    {
+      "id": "2",
+      "title": "React Fundamentals",
+      "duration": 25,
+      "totalMarks": 15
+    },
+    {
+      "id": "3",
+      "title": "HTML FUNDAMENTALS",
+      "duration": 20,
+      "totalMarks": 15
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "assessmentId": 1,
+      "questionText": "What is React?",
+      "optionA": "Library",
+      "optionB": "Database",
+      "optionC": "Language",
+      "optionD": "Framework",
+      "correctAnswer": "Library",
+      "marks": 5
+    },
+    {
+      "id": "2",
+      "assessmentId": 1,
+      "questionText": "What is Hooks?",
+      "optionA": "Library",
+      "optionB": "Special Functions",
+      "optionC": "Language",
+      "optionD": "Framework",
+      "correctAnswer": "Special Functions",
+      "marks": 5
+    },
+    {
+      "id": "3",
+      "assessmentId": 2,
+      "questionText": "What is Java?",
+      "optionA": "Library",
+      "optionB": "Database",
+      "optionC": "Language",
+      "optionD": "Framework",
+      "correctAnswer": "Language",
+      "marks": 5
+    },
+    {
+      "id": "4",
+      "assessmentId": 2,
+      "questionText": "What is Java?",
+      "optionA": "Library",
+      "optionB": "Database",
+      "optionC": "Language",
+      "optionD": "Framework",
+      "correctAnswer": "Language",
+      "marks": 5
+    }
+  ],
+  "results": [
+    {
+      "id": "1",
+      "assessmentId": 1,
+      "candidateName": "Amit",
+      "score": 18
+    },
+    {
+      "id": "2",
+      "assessmentId": 1,
+      "candidateName": "Riya",
+      "score": 15
+    }
+  ]
+}
